@@ -68,7 +68,3 @@ onerust-ui
 ## Security
 
 See [`SECURITY.md`](SECURITY.md) for OAuth2 PKCE + CSRF `state` validation, ephemeral WebView isolation, symlink-hardened cache relocation, and input sanitization details.
-
-## License
-
-Licensed under the [MIT License](LICENSE).
