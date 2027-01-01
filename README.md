@@ -71,4 +71,4 @@ See [`SECURITY.md`](SECURITY.md) for OAuth2 PKCE + CSRF `state` validation, ephe
 
 ## License
 
-Dual-licensed under `MIT OR Apache-2.0`.
+Licensed under the [MIT License](LICENSE).
