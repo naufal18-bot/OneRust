@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="packaging/icons/onerust-128.png" alt="OneRust" width="128" height="128" />
+</p>
+
 # OneRust (`v0.1.0`)
 
 **OneRust** is a fast, lightweight Microsoft OneDrive **Files On-Demand** FUSE3 client for Linux, written in Rust for instant directory browsing, sparse chunk hydration, and clean multi-account desktop integration.
@@ -33,9 +37,16 @@
 
 ### Debian / Ubuntu / Kubuntu (`.deb`)
 
-Build or install the `.deb` package:
+Download the pre-built package from [**GitHub Releases (`v0.1.0`)**](https://github.com/naufal18-bot/OneRust/releases/download/v0.1.0/onerust_0.1.0_amd64.deb) ([all releases](https://github.com/naufal18-bot/OneRust/releases)) and install:
 
 ```bash
+sudo apt install ./onerust_0.1.0_amd64.deb
+```
+
+Or build the `.deb` package from source:
+
+```bash
+cargo build --release --workspace
 ./packaging/build-deb.sh
 sudo apt install ./dist/onerust_0.1.0_amd64.deb
 ```
