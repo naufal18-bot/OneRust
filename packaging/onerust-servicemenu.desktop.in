@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/all;
+Actions=PinOffline;DehydrateCloud;
+X-KDE-Priority=TopLevel
+X-KDE-Submenu=OneRust
+
+[Desktop Action PinOffline]
+Name=Keep Offline (Download Now)
+Name[id]=Unduh ke Lokal (Selalu Tersedia Offline)
+Icon=vcs-normal
+Exec=@BINDIR@/onerust --pin %F
+
+[Desktop Action DehydrateCloud]
+Name=Free Up Space (Cloud-Only)
+Name[id]=Bebaskan Ruang (Jadikan Cloud-Only)
+Icon=vcs-update-required
+Exec=@BINDIR@/onerust --dehydrate %F

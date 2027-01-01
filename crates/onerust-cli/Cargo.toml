@@ -1,0 +1,19 @@
+[package]
+name = "onerust-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description.workspace = true
+
+[[bin]]
+name = "onerust"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+libc.workspace = true
+onerust-daemon = { path = "../onerust-daemon" }
+tokio.workspace = true
+tracing.workspace = true

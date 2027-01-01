@@ -1,0 +1,18 @@
+/target/
+/dist/
+*.deb
+*.so
+*.moc
+**/*.rs.bk
+.DS_Store
+
+# Runtime secrets, configs, logs, and local cache state
+auth_tokens.json
+sync_status.json
+config.yml
+*.redb
+.env
+.env.*
+*.log
+*.key
+*.pem

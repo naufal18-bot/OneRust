@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=OneRust Tray
+Comment=System tray monitor and on-demand sync for OneRust
+Comment[id]=Ikon tray status sinkronisasi dan pengelola akun OneRust
+Type=Application
+Exec=@BINDIR@/onerust-ui --tray
+Icon=@ICON_EXEC@
+Categories=Utility;Network;
+Terminal=false
+X-GNOME-Autostart-enabled=true

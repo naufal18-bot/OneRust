@@ -1,0 +1,31 @@
+[package]
+name = "onerust-cache"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+bitvec.workspace = true
+bytes.workspace = true
+chrono.workspace = true
+dashmap.workspace = true
+futures.workspace = true
+libc.workspace = true
+moka.workspace = true
+onerust-graph = { path = "../onerust-graph" }
+parking_lot.workspace = true
+postcard.workspace = true
+redb.workspace = true
+rustix.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+slab.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile = "3.20"
+wiremock.workspace = true

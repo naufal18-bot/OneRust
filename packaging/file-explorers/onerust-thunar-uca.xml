@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <icon>vcs-normal</icon>
+    <name>OneRust: Keep Offline</name>
+    <submenu>OneRust</submenu>
+    <unique-id>onerust-pin-offline-2026</unique-id>
+    <command>@BINDIR@/onerust --pin %F</command>
+    <description>Download selected cloud files for offline access</description>
+    <patterns>*</patterns>
+    <directories/>
+    <other-files/>
+    <text-files/>
+    <image-files/>
+    <audio-files/>
+    <video-files/>
+  </action>
+  <action>
+    <icon>vcs-update-required</icon>
+    <name>OneRust: Free Up Space (Cloud-Only)</name>
+    <submenu>OneRust</submenu>
+    <unique-id>onerust-cloud-only-2026</unique-id>
+    <command>@BINDIR@/onerust --dehydrate %F</command>
+    <description>Convert local cached files back to cloud-only placeholders</description>
+    <patterns>*</patterns>
+    <other-files/>
+    <text-files/>
+    <image-files/>
+    <audio-files/>
+    <video-files/>
+  </action>
+</actions>

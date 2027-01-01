@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=OneRust
+GenericName=Cloud Drive Client
+GenericName[id]=Klien Cloud Drive
+Comment=OneDrive Files On-Demand client for Linux
+Comment[id]=Klien OneDrive Files On-Demand untuk Linux
+Type=Application
+Exec=@BINDIR@/onerust-ui
+Icon=@ICON_EXEC@
+Categories=Utility;Network;FileTransfer;
+Terminal=false
+StartupNotify=true
+StartupWMClass=onerust-ui

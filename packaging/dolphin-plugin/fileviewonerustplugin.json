@@ -1,0 +1,7 @@
+{
+    "KPlugin": {
+        "Description": "Shows local cached vs cloud-only OneRust file status badges in Dolphin",
+        "Name": "OneRust"
+    },
+    "MimeType": "text/plain;"
+}

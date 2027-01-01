@@ -1,0 +1,17 @@
+[package]
+name = "onerust-fuse"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bytes.workspace = true
+dashmap.workspace = true
+fuse3.workspace = true
+futures.workspace = true
+libc.workspace = true
+onerust-cache = { path = "../onerust-cache" }
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
